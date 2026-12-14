@@ -10,6 +10,9 @@ labels:
   - Learning
 ---
 
+<h3>Final Project</h3>
+Planning ahead and working in a timely matter is not something I'm very good at. So, when developing for the final group project, I ended up having some issues of my own.
+
 <img class="img-fluid" src="../img/FinalLandingPage.png">
 
 <h3>Group Work</h3>
