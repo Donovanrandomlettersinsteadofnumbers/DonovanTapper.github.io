@@ -11,7 +11,7 @@ labels:
   - AI
 ---
 
-<img class="img-fluid" src="../img/.png">
+<img class="img-fluid" src="../img/robobobot.jpg">
 
 <h1>Introduction</h1>
 
