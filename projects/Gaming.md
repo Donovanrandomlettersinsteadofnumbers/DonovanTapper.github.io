@@ -4,7 +4,7 @@ type: project
 image: img/solb.png
 title: "Fighting Gmaes"
 date: 2026
-published: true
+published: false
 labels:
   - Games
 summary: "I am pretty good at competitive fighting games."
