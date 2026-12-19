@@ -12,6 +12,8 @@ labels:
 <h3>Smart / Not Smart</h3>
 Smart questions in software engineering seem to be important to better filter out the things that can be easily solved from a problem that someone may actually be struggling to solve. A smart question shows that the person asking has already tried finding a solution and gives a detailed explanation to what the problem is. This makes it as easy as possible to involved with the question. While a not smart question looks like something you would write for a google search or to ChatGPT. 
 
+<img class="img-fluid" src="../img/dumbquestions.png">
+
 <h3>Examples</h3>
 <h4>Smart Question</h4>
 This user starts by explaining what they are trying to do and what they have already tried, and then says what. Then it shows the methods they tried to use to get what they wanted. The user then gets multiple responses of very detailed solutions and explanations. 
