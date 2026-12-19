@@ -2,12 +2,12 @@
 layout: project
 type: project
 image: img/yzzid.png
-title: "I Draw"
+title: "Art"
 date: 2026
 published: true
 labels:
   - Art
-summary: "I can draw."
+summary: "I enjoy art and like to draw."
 ---
 
 <img class="img-fluid" src="../projects/dizzy.png">
