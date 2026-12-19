@@ -4,7 +4,7 @@ type: essay
 title: "Software Engineering and Design"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-03
-published: true
+published: false
 labels:
   - Software Engineering
   - Learning
