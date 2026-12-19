@@ -12,4 +12,4 @@ summary: "I can draw."
 
 <img class="img-fluid" src="../projects/dizzy.png">
 
-I draw sometimes. That's it.
+I like to draw sometimes, mostly as a hobby. Have taken a few classes in high school and college as well. Have also taken a class in graphic design which could be helpful. 
